@@ -10,6 +10,7 @@ We made extensive use of AWS services including:
 * **API Gateway** for exposing API endpoints coded up in our Node.js project 
 * **AWS Lambda** for managing our serverless lambda functions
 * **serverless CLI**
+* **AWS SDK for Node.js**
 
 ### Challenges included:
 * Weather! We were hit by the biggest Seattle snowstorms in decades right in the middle of the project. Both of us were without power for long stretches.
@@ -25,6 +26,15 @@ We made extensive use of AWS services including:
 * Figuring out the handshake between our team and the Socket.io server team
 * Auto-persisting the messageId key
 * Figuring out how to query the DynamoDB table by the partition key (logging to CloudWatch helped us to figure out we needed to parse the event object for the queryStringParameters object rather than the pathParameters object)
+
+### Useful Resources / Credits
+* https://serverless-stack.com
+* https://serverless.com/blog/serverless-express-rest-api/
+* https://aws.amazon.com/blogs/database/choosing-the-right-dynamodb-partition-key/
+* https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.html#Query.KeyConditionExpressions
+* https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.html#Query.FilterExpression
+* https://serverless.com/blog/serverless-ops-logs/
+* https://stackoverflow.com/questions/47327765/creating-two-dynamodb-tables-in-serverless-yml
 
 
 

@@ -5,21 +5,21 @@ The product idea: a chat application that only keeps the last few messages. With
 The architecture includes:
 
 ### Client Layer:
-* a React.js-based web client
-* a React Native-based phone client
+* a _React.js_-based web client
+* a _React Native_-based phone client
 
 ### Server Layer:
-* both of which talk to a Socket.io server providing chat rooms
-* which is deployed to a Docker container
-* which is hosted on AWS ECS (Elastic Container Service)
-* which auto-deploys based on changes to a GitHub repo
-* and managed by AWS FarGate container service
+* both of which talk to a _Socket.io_ server providing chat rooms
+* which is deployed to a _Docker_ container
+* which is hosted on _AWS ECS_ (Elastic Container Service)
+* which auto-deploys based on changes to a _GitHub_ repo
+* and managed by _AWS FarGate_ container service
 
 ### Persistence Layer:
 The Socket.io chat server POSTs and GETs data when necessary:
-* by calling routes exposed via AWS API Gateway
-* which invokes AWS Lambda Functions
-* which manage the routes that persist the data or retrieve it by chat room.
+* by calling routes exposed via _AWS API Gateway_
+* which invoke  _serverless AWS Lambda Functions_
+* which manage the routes that persist or retrieve data from a _DynamoDb_ instance.
 
 
  

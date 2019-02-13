@@ -4,21 +4,22 @@ Chris Kozlowski and Kevin O'Halloran
 Using the serverless CLI and the AWS Lambda service, we built several trial Node.js projects for managing our lambda functions and database tables.
 
 We made extensive use of AWS services including: 
-* IAM Management for account management and permissions 
-* DynamoDB for persistence 
-* CloudWatch for logging
-* API Gateway for exposing API endpoints coded up in our Node.js project 
-* AWS Lambda for managing our serverless lambda functions
+* **IAM Management** for account management and permissions 
+* **DynamoDB** for persistence 
+* **CloudWatch** for logging
+* **API Gateway** for exposing API endpoints coded up in our Node.js project 
+* **AWS Lambda** for managing our serverless lambda functions
 
-Challenges included:
+### Challenges included:
 * Weather! We were hit by the biggest Seattle snowstorms in decades right in the middle of the project. Both of us were without power for long stretches.
 * Getting up-to-speed on using the various AWS services
 * Learning the serverless CLI -- which we quickly both came to really like.
 
-Design issues included:
-* Figuring out the right primary key structure for our table (we created a compound key based on a partition key (the room field) and the messageId sort key).
-* Figuring out the handshake between our team and the Socket.io server team.
-* Figuring out how to query the DynamoDB table by the partition key (logging to CloudWatch helped us to figure out we needed to parse the event object for the queryStringParameters object rather than the pathParameters object).
+### Design issues included:
+* Figuring out the right primary key structure for our table (we created a compound key based on a partition key (the room field) and the messageId sort key)
+* Figuring out the handshake between our team and the Socket.io server team
+* Auto-persisting the messageId key
+* Figuring out how to query the DynamoDB table by the partition key (logging to CloudWatch helped us to figure out we needed to parse the event object for the queryStringParameters object rather than the pathParameters object)
 
 
 

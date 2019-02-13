@@ -9,6 +9,7 @@ We made extensive use of AWS services including:
 * **CloudWatch** for logging
 * **API Gateway** for exposing API endpoints coded up in our Node.js project 
 * **AWS Lambda** for managing our serverless lambda functions
+* **serverless CLI**
 
 ### Challenges included:
 * Weather! We were hit by the biggest Seattle snowstorms in decades right in the middle of the project. Both of us were without power for long stretches.

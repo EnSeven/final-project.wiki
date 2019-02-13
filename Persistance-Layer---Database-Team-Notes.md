@@ -34,6 +34,7 @@ We made extensive use of AWS services including:
 * https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.html#Query.KeyConditionExpressions
 * https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.html#Query.FilterExpression
 * https://serverless.com/blog/serverless-ops-logs/
+* https://serverless.com/framework/docs/providers/aws/guide/serverless.yml/
 * https://stackoverflow.com/questions/47327765/creating-two-dynamodb-tables-in-serverless-yml
 
 

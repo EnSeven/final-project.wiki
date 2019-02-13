@@ -14,6 +14,10 @@ We made extensive use of AWS services including:
 * Weather! We were hit by the biggest Seattle snowstorms in decades right in the middle of the project. Both of us were without power for long stretches.
 * Getting up-to-speed on using the various AWS services
 * Learning the serverless CLI -- which we quickly both came to really like.
+* serverless.yml correct syntax
+* poor documentation
+* trying to get serverless and dynamoDb local versions running -- this was a dead-end for us
+* figuring out whether to just use AWS Lambda client or a node project for creating the serverless functions and routes
 
 ### Design issues included:
 * Figuring out the right primary key structure for our table (we created a compound key based on a partition key (the room field) and the messageId sort key)

@@ -15,8 +15,9 @@ We made extensive use of AWS services including:
 ### Challenges included:
 * Weather! We were hit by the biggest Seattle snowstorms in decades right in the middle of the project. Both of us were without power for long stretches.
 * Getting up-to-speed on using the various AWS services
-* Learning the serverless CLI -- which we quickly both came to really like.
+* Learning the serverless CLI -- which we quickly both came to really like so not really an "issue"...
 * serverless.yml correct syntax
+* odd behavior in AWS. For example, redeploys were prevented by objects already existing -- hmm -- why does that prevent a redeploy? When we deleted those objects and saw and in the AWS console that they were in fact deleted, Cloud Front continued to believe one of the objects still existed and continued to prevent redeploy.
 * poor documentation
 * trying to get serverless and dynamoDb local versions running -- this was a dead-end for us
 * figuring out whether to just use AWS Lambda client or a node project for creating the serverless functions and routes

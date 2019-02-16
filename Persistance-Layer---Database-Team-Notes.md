@@ -12,6 +12,28 @@ We made extensive use of AWS services including:
 * **serverless CLI**
 * **AWS SDK for Node.js**
 
+### Operational Overview:
+
+#### API Server and Database
+- Implemented with DynamoDB, Lambda Functions, and API Gateway through Amazon Web Sevices (AWS).
+- Utilizes the Serverless Node.js framework for building and deployment
+
+#### serverless.yml
+- This file allows us to build templates for services in AWS or other cloud services providers.
+- When deployed, this template is used to automatically create or manage the resources and services in AWS.
+
+#### DynamoDB
+- NoSQL database architecture provided through AWS.
+- Accessable through RESTful calls and can pass data with a pre-defined parameters object.
+ 
+#### Lambda Functions
+- These functions take advantage of AWS's 'function-as-a-service' abilities.
+- Functions are triggered by travelling to it's route defined in API Gateway. 
+
+#### API Gateway
+- Tracks routes, subroutes, and query strings
+- Invokes the Lambda function for that route when the route is called.
+
 ### Challenges included:
 * Weather! We were hit by the biggest Seattle snowstorms in decades right in the middle of the project. Both of us were without power for long stretches.
 * Getting up-to-speed on using the various AWS services

@@ -14,7 +14,7 @@ We made extensive use of AWS services including:
 
 ### Operational Overview:
 
-##### API Server and Database
+##### Overall API Server and Database Architecture
 - Implemented with DynamoDB, Lambda Functions, and API Gateway through Amazon Web Sevices (AWS).
 - Utilizes the Serverless Node.js framework for building and deployment
 

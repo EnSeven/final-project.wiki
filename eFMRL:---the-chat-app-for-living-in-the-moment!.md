@@ -9,7 +9,7 @@ The architecture includes:
 * a _React Native_-based phone client
 
 ### Server Layer:
-* both of which talk to a _Socket.io_ server providing chat rooms
+* clients talk to a _Socket.io_ server providing chat rooms
 * which is deployed to a _Docker_ container
 * which is hosted on _AWS ECS_ (Elastic Container Service)
 * which auto-deploys based on changes to a _GitHub_ repo
@@ -19,7 +19,7 @@ The architecture includes:
 The Socket.io chat server POSTs and GETs data when necessary:
 * by calling routes exposed via _AWS API Gateway_
 * which invoke  _serverless AWS Lambda Functions_
-* which manage the routes that persist or retrieve data from a _DynamoDb_ instance.
+* which manage the routes that persist or retrieve data from a _DynamoDb_ key-value pair database instance.
 
 
  

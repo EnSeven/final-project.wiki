@@ -20,13 +20,13 @@ We made extensive use of AWS services including:
 * odd behavior in AWS. For example, redeploys were prevented by objects already existing -- hmm -- why does that prevent a redeploy? When we deleted those objects and saw and in the AWS console that they were in fact deleted, Cloud Front continued to believe one of the objects still existed and continued to prevent redeploy.
 * poor documentation
 * trying to get serverless and dynamoDb local versions running -- this was a dead-end for us
-* figuring out whether to just use AWS Lambda client or a node project for creating the serverless functions and routes
+* figuring out whether to just use AWS Lambda console or a node project for creating the serverless functions and routes
 
 ### Design issues included:
-* Figuring out the right primary key structure for our table (we created a compound key based on a partition key (the room field) and the messageId sort key)
-* Figuring out the handshake between our team and the Socket.io server team
-* Auto-persisting the messageId key
+* Figuring out the right primary key structure for our table (eventually we created a compound key based on a partition key (the room field) and the messageId sort key)
+* Auto-persisting the messageId key - not hard to do at all 
 * Figuring out how to query the DynamoDB table by the partition key (logging to CloudWatch helped us to figure out we needed to parse the event object for the queryStringParameters object rather than the pathParameters object)
+* Figuring out the handshake between our team and the Socket.io server team
 
 ### Useful Resources / Credits
 * https://serverless-stack.com

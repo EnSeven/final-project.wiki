@@ -14,23 +14,23 @@ We made extensive use of AWS services including:
 
 ### Operational Overview:
 
-#### API Server and Database
+##### API Server and Database
 - Implemented with DynamoDB, Lambda Functions, and API Gateway through Amazon Web Sevices (AWS).
 - Utilizes the Serverless Node.js framework for building and deployment
 
-#### serverless.yml
+##### serverless.yml
 - This file allows us to build templates for services in AWS or other cloud services providers.
 - When deployed, this template is used to automatically create or manage the resources and services in AWS.
 
-#### DynamoDB
+##### DynamoDB
 - NoSQL database architecture provided through AWS.
 - Accessable through RESTful calls and can pass data with a pre-defined parameters object.
  
-#### Lambda Functions
+##### Lambda Functions
 - These functions take advantage of AWS's 'function-as-a-service' abilities.
 - Functions are triggered by travelling to it's route defined in API Gateway. 
 
-#### API Gateway
+##### API Gateway
 - Tracks routes, subroutes, and query strings
 - Invokes the Lambda function for that route when the route is called.
 
